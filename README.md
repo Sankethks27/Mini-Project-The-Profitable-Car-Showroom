@@ -170,10 +170,6 @@ If you find this project useful, consider giving this repository a star!
 
 **Turning data into insights and insights into business decisions.**
 
-## 🤝🏿 **Contributing**
-
-This portfolio represents my personal learning journey through the IBM Data Science Professional Certificate. While this is primarily a showcase of my work, I welcome discussions, feedback, and collaborations on data science projects.
-
 ## 📧 **Contact**
 
 **Sanketh Ks**  
